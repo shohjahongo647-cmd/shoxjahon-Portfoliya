@@ -1,0 +1,109 @@
+$asosiy_rang: #06173e;
+$karta_rangi: rgb(15, 109, 233);
+$border_rangi: #e2e8f0;
+$font_elementlari: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+.profil-kartasi {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: $font_elementlari;
+    background-color: $asosiy_rang;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+    &__blok {
+        background-color: $karta_rangi;
+        border: 1px solid $border_rangi;
+        border-radius: 16px;
+        padding: 32px;
+        width: 100%;
+        max-width: 380px;
+        text-align: center;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+            0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        transition: box-shadow 0.3s ease;
+
+        &__avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            box-shadow: 0 0 0 2px #2563eb;
+            margin-bottom: 20px;
+        }
+
+        &__ism {
+            font-size: 24px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 4px;
+        }
+
+        &__kasb {
+            font-size: 16px;
+            color: #4b5563;
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+    }
+}
+
+
+
+.profil-kartasi__blok .profil-kartasi__blok__bio {
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.profil-kartasi__blok__ijtimoiy {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+
+.profil-kartasi__blok__tugma:hover {
+    background-color: #1d4ed8;
+}
+
+.profil-kartasi__blok__ijtimoiy__link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #f3f4f6;
+    color: #4b5563;
+    transition: all 0.3s ease;
+}
+
+.profil-kartasi__blok__ijtimoiy__link:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.profil-kartasi__blok__ijtimoiy__link svg {
+    width: 20px;
+    height: 20px;
+}
+
+.profil-kartasi__blok__tugma {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
